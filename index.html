@@ -58,6 +58,8 @@
   .s-bar__tel { display: inline-flex; align-items: center; min-height: 44px; }
   @media (max-width: 640px) { .s-bar__tel { display: none; } }
   .consent-note a, .cookie a { padding: .75em 0; margin: -.75em 0; }
+  /* заголовки без переносов по слогам («согласо-ванной»): слово целиком уходит на новую строку */
+  h1, h2, h3 { -webkit-hyphens: manual !important; hyphens: manual !important; text-wrap: balance; }
   @media (max-width: 640px) {
     .cookie { gap: 12px; padding: 10px 12px 10px 14px; margin-inline: 0; bottom: calc(80px + env(safe-area-inset-bottom, 0px)); }
   }
